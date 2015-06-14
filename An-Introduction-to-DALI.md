@@ -28,6 +28,7 @@ DALI devices include fluorescent HF ballasts, low voltage transformers, PE cells
 
 ###DALI Transport
 DALI requires 2 wires to devices, in addition to mains cables if required. These wires are not polarity dependant which makes it simple to install. These wires are at ELV (Extra Low Voltage) potential and are looped to all devices. Some devices, such as HF ballasts are mains powered, and only have functional isolation between the mains and the DALI control. This means that even though the DALI control cable operates at ELV potential, it must be treated as if it were at mains potential. A DALI network requires a 24V DC 250 mA power supply to operate. This voltage appears on the data cables and can be used to supply power to peripherals that require it, such as motion detectors. A separate power supply can be used, some manufacturers have DALI gateways with an integral power supply. When choosing a DALI cable, use a mains rated cable with conductor sizes as 1.5mm² _avoid runs over 300 Meters_
+![](http://www.ledlightbulb.net/dali/wire.jpg)
 
 ###DALI Devices Power Consumption
 DALI devices consume power to operate. DALI ballasts have the capability of fully extinguishing the lamps with mains power still applied to the ballast. This can simplify the mains wiring of some implementations as there is no requirement to switch off the mains when the lights are turned off. Careful consideration should be given before deciding to leave the mains permanently applied to the ballasts as the control electronics in each ballast continues to draw energy even when the lamps are extinguished, with some brands of ballast this "off state" power consumption can be significantly high to become an energy management and wiring issue, particularly on sites with large numbers of ballasts.
@@ -81,4 +82,8 @@ addressing)"
 
 #DALI Controller
 This project is a self contained DALI controller that can be used as a gateway to link multiple DALI networks together. It has an inbuilt DALI network power supply, and a relay to automatically switch off power to ballasts when all are at 0%.
+![](http://www.mouser.com/images/microsites/lighting-addresable-fig-04.png)
+
+#DALI bus schematics
+![](http://www.mouser.com/images/microsites/lighting-addresable-fig-05.png)
  
